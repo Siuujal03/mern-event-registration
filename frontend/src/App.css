@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.hero {
+
+  background: #2563eb;
+  color: white;
+
+  text-align: center;
+
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.stats {
+
+  display: flex;
+
+  gap: 20px;
+
+  padding: 20px;
+}
+
+.stat-card {
+
+  flex: 1;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  text-align: center;
+}
+
+.registration-form {
+
+  background: white;
+
+  margin: 20px;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+input,
+select {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+}
+
+button {
+
+  padding: 10px;
+
+  border: none;
+
+  background: #2563eb;
+  color: white;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+}
+
+.registrations-container {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 20px;
+
+  padding: 20px;
+}
+
+.registration-card {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 8px;
+}
+
+.ticket-badge {
+
+  display: inline-block;
+
+  background: #111827;
+
+  color: white;
+
+  padding: 5px 10px;
+
+  border-radius: 5px;
+
+  margin-top: 10px;
+}
+
+.buttons {
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: 15px;
+}
